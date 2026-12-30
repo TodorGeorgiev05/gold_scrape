@@ -1,15 +1,15 @@
 [
   {
-    "timestamp": "2026-12-30T05:45:39+03:00",
+    "timestamp": "2026-12-30T12:59:00+03:00",
     "seller": "tavex_1g",
     "buy_price": 123.0,
     "sell_price": 111.0
   },
   {
-    "timestamp": "2026-12-30T05:45:39+03:00",
+    "timestamp": "2026-12-30T12:59:00+03:00",
     "seller": "tavex_100g",
-    "buy_price": 10952.0,
-    "sell_price": 10788.0
+    "buy_price": 10964.0,
+    "sell_price": 10798.0
   },
   {
     "timestamp": "2026-11-17T13:39:00+03:00",
