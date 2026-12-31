@@ -1,173 +1,5 @@
 [
   {
-    "timestamp": "2025-12-30 23:15:57+00:00",
-    "seller": "tavex_100g",
-    "buy_price": 12188.69,
-    "sell_price": 11991.33
-  },
-  {
-    "timestamp": "2025-12-30 23:15:57+00:00",
-    "seller": "tavex_1g",
-    "buy_price": 136.51,
-    "sell_price": 123.73
-  },
-  {
-    "timestamp": "2025-12-30 23:15:57+00:00",
-    "seller": "topgold_100g",
-    "buy_price": 12048.0,
-    "sell_price": 12167.0
-  },
-  {
-    "timestamp": "2025-12-30 23:15:57+00:00",
-    "seller": "zlatenrezerv_100g",
-    "buy_price": 12164.08,
-    "sell_price": 11951.31
-  },
-  {
-    "timestamp": "2025-12-30 23:31:27+00:00",
-    "seller": "topgold_100g",
-    "buy_price": 12024.0,
-    "sell_price": 12143.0
-  },
-  {
-    "timestamp": "2025-12-30 23:31:27+00:00",
-    "seller": "zlatenrezerv_100g",
-    "buy_price": 12145.26,
-    "sell_price": 11917.52
-  },
-  {
-    "timestamp": "2025-12-30 23:31:27+00:00",
-    "seller": "tavex_1g",
-    "buy_price": 136.51,
-    "sell_price": 123.73
-  },
-  {
-    "timestamp": "2025-12-30 23:31:27+00:00",
-    "seller": "tavex_100g",
-    "buy_price": 12194.31,
-    "sell_price": 11996.95
-  },
-  {
-    "timestamp": "2025-12-30 23:42:30+00:00",
-    "seller": "topgold_100g",
-    "buy_price": 12038.0,
-    "sell_price": 12157.0
-  },
-  {
-    "timestamp": "2025-12-30 23:42:30+00:00",
-    "seller": "zlatenrezerv_100g",
-    "buy_price": 12152.5,
-    "sell_price": 11937.69
-  },
-  {
-    "timestamp": "2025-12-30 23:42:30+00:00",
-    "seller": "tavex_1g",
-    "buy_price": 136.51,
-    "sell_price": 123.73
-  },
-  {
-    "timestamp": "2025-12-30 23:42:30+00:00",
-    "seller": "tavex_100g",
-    "buy_price": 12197.89,
-    "sell_price": 11994.4
-  },
-  {
-    "timestamp": "2025-12-30 23:50:29+00:00",
-    "seller": "zlatenrezerv_100g",
-    "buy_price": 12145.27,
-    "sell_price": 11926.27
-  },
-  {
-    "timestamp": "2025-12-30 23:50:29+00:00",
-    "seller": "topgold_100g",
-    "buy_price": 12032.0,
-    "sell_price": 12151.0
-  },
-  {
-    "timestamp": "2025-12-30 23:50:29+00:00",
-    "seller": "tavex_1g",
-    "buy_price": 136.51,
-    "sell_price": 123.73
-  },
-  {
-    "timestamp": "2025-12-30 23:50:29+00:00",
-    "seller": "tavex_100g",
-    "buy_price": 12197.89,
-    "sell_price": 11994.4
-  },
-  {
-    "timestamp": "2025-12-30 23:58:02+00:00",
-    "seller": "tavex_100g",
-    "buy_price": 12197.89,
-    "sell_price": 11994.4
-  },
-  {
-    "timestamp": "2025-12-30 23:58:02+00:00",
-    "seller": "tavex_1g",
-    "buy_price": 136.51,
-    "sell_price": 123.73
-  },
-  {
-    "timestamp": "2025-12-30 23:58:02+00:00",
-    "seller": "topgold_100g",
-    "buy_price": 12026.0,
-    "sell_price": 12145.0
-  },
-  {
-    "timestamp": "2025-12-30 23:58:02+00:00",
-    "seller": "zlatenrezerv_100g",
-    "buy_price": 12148.76,
-    "sell_price": 11933.54
-  },
-  {
-    "timestamp": "2025-12-31 01:26:44+00:00",
-    "seller": "tavex_100g",
-    "buy_price": 12222.94,
-    "sell_price": 12023.54
-  },
-  {
-    "timestamp": "2025-12-31 01:26:44+00:00",
-    "seller": "topgold_100g",
-    "buy_price": 12078.0,
-    "sell_price": 12197.0
-  },
-  {
-    "timestamp": "2025-12-31 01:26:44+00:00",
-    "seller": "zlatenrezerv_100g",
-    "buy_price": 12207.76,
-    "sell_price": 11986.0
-  },
-  {
-    "timestamp": "2025-12-31 01:26:44+00:00",
-    "seller": "tavex_1g",
-    "buy_price": 137.03,
-    "sell_price": 123.73
-  },
-  {
-    "timestamp": "2025-12-31 03:10:27+00:00",
-    "seller": "tavex_100g",
-    "buy_price": 12219.88,
-    "sell_price": 12023.54
-  },
-  {
-    "timestamp": "2025-12-31 03:10:27+00:00",
-    "seller": "tavex_1g",
-    "buy_price": 137.03,
-    "sell_price": 123.73
-  },
-  {
-    "timestamp": "2025-12-31 03:10:27+00:00",
-    "seller": "topgold_100g",
-    "buy_price": 12081.0,
-    "sell_price": 12200.0
-  },
-  {
-    "timestamp": "2025-12-31 03:10:27+00:00",
-    "seller": "zlatenrezerv_100g",
-    "buy_price": 12192.99,
-    "sell_price": 11977.47
-  },
-  {
     "timestamp": "2025-12-31 04:06:57+00:00",
     "seller": "tavex_100g",
     "buy_price": 12219.88,
@@ -152680,5 +152512,17 @@
     "seller": "tavex_100g",
     "buy_price": 10939.0,
     "sell_price": 10770.0
+  },
+  {
+    "timestamp": "2026-12-31T06:37:16+03:00",
+    "seller": "tavex_1g",
+    "buy_price": 124.0,
+    "sell_price": 112.0
+  },
+  {
+    "timestamp": "2026-12-31T06:37:16+03:00",
+    "seller": "tavex_100g",
+    "buy_price": 11049.0,
+    "sell_price": 10882.0
   }
 ]
