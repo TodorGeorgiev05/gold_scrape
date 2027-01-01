@@ -1,125 +1,5 @@
 [
   {
-    "timestamp": "2026-01-01 01:56:20+00:00",
-    "seller": "topgold_100g",
-    "buy_price": 12000.0,
-    "sell_price": 12118.0
-  },
-  {
-    "timestamp": "2026-01-01 01:56:20+00:00",
-    "seller": "zlatenrezerv_100g",
-    "buy_price": 12115.77,
-    "sell_price": 11901.76
-  },
-  {
-    "timestamp": "2026-01-01 03:44:24+00:00",
-    "seller": "zlatenrezerv_100g",
-    "buy_price": 12116.05,
-    "sell_price": 11901.66
-  },
-  {
-    "timestamp": "2026-01-01 03:44:24+00:00",
-    "seller": "topgold_100g",
-    "buy_price": 12000.0,
-    "sell_price": 12118.0
-  },
-  {
-    "timestamp": "2026-01-01 04:36:42+00:00",
-    "seller": "topgold_100g",
-    "buy_price": 12000.0,
-    "sell_price": 12118.0
-  },
-  {
-    "timestamp": "2026-01-01 04:36:42+00:00",
-    "seller": "zlatenrezerv_100g",
-    "buy_price": 12116.8,
-    "sell_price": 11902.62
-  },
-  {
-    "timestamp": "2026-01-01 05:03:45+00:00",
-    "seller": "topgold_100g",
-    "buy_price": 12000.0,
-    "sell_price": 12118.0
-  },
-  {
-    "timestamp": "2026-01-01 05:03:45+00:00",
-    "seller": "zlatenrezerv_100g",
-    "buy_price": 12115.79,
-    "sell_price": 11901.66
-  },
-  {
-    "timestamp": "2026-01-01 05:36:37+00:00",
-    "seller": "topgold_100g",
-    "buy_price": 12000.0,
-    "sell_price": 12118.0
-  },
-  {
-    "timestamp": "2026-01-01 05:36:37+00:00",
-    "seller": "zlatenrezerv_100g",
-    "buy_price": 12115.98,
-    "sell_price": 11901.74
-  },
-  {
-    "timestamp": "2026-01-01 05:52:51+00:00",
-    "seller": "topgold_100g",
-    "buy_price": 12000.0,
-    "sell_price": 12118.0
-  },
-  {
-    "timestamp": "2026-01-01 05:52:51+00:00",
-    "seller": "zlatenrezerv_100g",
-    "buy_price": 12116.13,
-    "sell_price": 11905.49
-  },
-  {
-    "timestamp": "2026-01-01 05:59:06+00:00",
-    "seller": "topgold_100g",
-    "buy_price": 12000.0,
-    "sell_price": 12118.0
-  },
-  {
-    "timestamp": "2026-01-01 05:59:06+00:00",
-    "seller": "zlatenrezerv_100g",
-    "buy_price": 12118.09,
-    "sell_price": 11901.51
-  },
-  {
-    "timestamp": "2026-01-01 06:34:47+00:00",
-    "seller": "zlatenrezerv_100g",
-    "buy_price": 12116.03,
-    "sell_price": 11901.82
-  },
-  {
-    "timestamp": "2026-01-01 06:34:47+00:00",
-    "seller": "topgold_100g",
-    "buy_price": 12000.0,
-    "sell_price": 12118.0
-  },
-  {
-    "timestamp": "2026-01-01 06:58:29+00:00",
-    "seller": "topgold_100g",
-    "buy_price": 12000.0,
-    "sell_price": 12118.0
-  },
-  {
-    "timestamp": "2026-01-01 06:58:29+00:00",
-    "seller": "zlatenrezerv_100g",
-    "buy_price": 12118.09,
-    "sell_price": 11901.01
-  },
-  {
-    "timestamp": "2026-01-01 07:21:40+00:00",
-    "seller": "topgold_100g",
-    "buy_price": 12000.0,
-    "sell_price": 12118.0
-  },
-  {
-    "timestamp": "2026-01-01 07:21:40+00:00",
-    "seller": "zlatenrezerv_100g",
-    "buy_price": 12115.85,
-    "sell_price": 11901.69
-  },
-  {
     "timestamp": "2026-01-01 07:39:36+00:00",
     "seller": "topgold_100g",
     "buy_price": 12000.0,
@@ -150952,5 +150832,17 @@
     "seller": "tavex_100g",
     "buy_price": 11126.0,
     "sell_price": 10956.0
+  },
+  {
+    "timestamp": "2027-01-01T10:32:03+03:00",
+    "seller": "tavex_1g",
+    "buy_price": 124.0,
+    "sell_price": 113.0
+  },
+  {
+    "timestamp": "2027-01-01T10:32:03+03:00",
+    "seller": "tavex_100g",
+    "buy_price": 11125.0,
+    "sell_price": 10954.0
   }
 ]
